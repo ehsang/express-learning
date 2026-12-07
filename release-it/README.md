@@ -13,3 +13,4 @@ Labs are TypeScript and need only Node 22.18+ (`node file.ts`).
 | # | Chapter | Lab |
 |---|---|---|
 | 1 | [Living in Production](ch01-living-in-production/) | Downtime cost calculator |
+| 2 | [The Exception That Grounded an Airline](ch02-exception-that-grounded-an-airline/) | Connection pool leak |
